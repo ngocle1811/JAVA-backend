@@ -1,0 +1,49 @@
+### Build Tools (Maven/Gradle) ###
+target/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+!.mvn/wrapper/maven-wrapper.jar
+.kotlin
+
+### IDE - IntelliJ IDEA ###
+# Chặn toàn bộ thư mục idea để tránh conflict workspace.xml
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### IDE - Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IDE - NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### IDE - VS Code ###
+.vscode/
+
+### Mac OS / Windows OS ###
+.DS_Store
+Thumbs.db
+
+### Logs & Caches ###
+*.log
+*.cache
+*.tmp
+
+### Security (Bảo mật Mật khẩu) ###
+.env
+.env.local
